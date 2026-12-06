@@ -1,16 +1,32 @@
-# bmi_calculator_app
+# BMI Calculator App
 
-A new Flutter project.
+A Flutter application for exploring a body-mass-index (BMI) calculator interface. The repository contains a single main Dart entry point and uses Syncfusion Flutter Gauges for gauge-style UI elements.
+
+## Technology
+- Flutter and Dart
+- Syncfusion Flutter Gauges
+- Material UI
 
 ## Getting Started
+```bash
+git clone https://github.com/nurul-00/BMI_CALCULATOR_APP.git
+cd BMI_CALCULATOR_APP
+flutter pub get
+flutter run
+```
 
-This project is a starting point for a Flutter application.
+## Development Checks
+```bash
+flutter analyze
+flutter test
+```
 
-A few resources to get you started if this is your first Flutter project:
+## BMI Reference
+BMI is a screening measure calculated as weight in kilograms divided by height in metres squared. It is not a diagnosis and should not be used as a substitute for professional medical assessment.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Project Structure
+- `lib/main.dart` — app entry point and primary UI
+- `pubspec.yaml` — package metadata and dependencies
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Status
+Educational Flutter app. Review the calculation, input validation, and displayed category ranges in source code before relying on results. No license is currently specified.
